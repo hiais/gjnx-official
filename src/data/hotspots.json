@@ -10,14 +10,24 @@
     "trend": "up"
   },
   {
+    "title": "60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名",
+    "source": "OSChina",
+    "link": "https://www.oschina.net/news/503945",
+    "abstract": "11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开展创新应用设计与原型开发，推动前沿技术的实践探索与创新成果转化。 据悉，本届大赛设立总额60万元的现金奖池。除现金奖励外，赛事还提......",
+    "pscore": 85,
+    "category": "CHIP_FRONT",
+    "rank": "02",
+    "trend": "up"
+  },
+  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "source": "ArsTechnica",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "02",
-    "trend": "down"
+    "rank": "03",
+    "trend": "up"
   },
   {
     "title": "Google Cloud TPUs made available to Hugging Face users",
@@ -26,7 +36,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "03",
+    "rank": "04",
     "trend": "down"
   },
   {
@@ -34,16 +44,6 @@
     "source": "HuggingFace",
     "link": "https://huggingface.co/blog/tf_tpu",
     "abstract": "",
-    "pscore": 82,
-    "category": "CHIP_FRONT",
-    "rank": "04",
-    "trend": "down"
-  },
-  {
-    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-    "source": "QbitAI",
-    "link": "https://www.qbitai.com/2026/11/513872.html",
-    "abstract": "加速布局国产化推理服务新赛道...",
     "pscore": 82,
     "category": "CHIP_FRONT",
     "rank": "05",
@@ -77,7 +77,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "08",
-    "trend": "down"
+    "trend": "up"
   },
   {
     "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
@@ -87,7 +87,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "09",
-    "trend": "down"
+    "trend": "up"
   },
   {
     "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
@@ -107,17 +107,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "11",
-    "trend": "down"
-  },
-  {
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-    "source": "HackerNews",
-    "link": "https://weights-as-code.pages.dev/",
-    "abstract": "Comments...",
-    "pscore": 70,
-    "category": "CHIP_FRONT",
-    "rank": "12",
-    "trend": "down"
+    "trend": "up"
   },
   {
     "title": "AMD Server Performance Up 200x Geo Mean & 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks",
@@ -126,7 +116,7 @@
     "abstract": "Last week I published benchmarks looking at how the new 6th Gen AMD EPYC \"Venice\" performance compares to the original 1st Gen EPYC \"Naples\". That was around 12x faster on a geo me...",
     "pscore": 66,
     "category": "CHIP_FRONT",
-    "rank": "13",
+    "rank": "12",
     "trend": "down"
   }
 ]
