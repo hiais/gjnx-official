@@ -10,13 +10,33 @@
     "trend": "up"
   },
   {
+    "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
+    "source": "SemiWiki",
+    "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
+    "abstract": "A data center switch undergoes rigorous checks across supply voltage, ambient temperature, network traffic, optics settings, and OS configuration after product design and before ma...",
+    "pscore": 89,
+    "category": "CHIP_FRONT",
+    "rank": "02",
+    "trend": "down"
+  },
+  {
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "source": "QbitAI",
+    "link": "https://www.qbitai.com/2026/12/514331.html",
+    "abstract": "明年要把72颗Rubin送进太空...",
+    "pscore": 85,
+    "category": "CHIP_FRONT",
+    "rank": "03",
+    "trend": "down"
+  },
+  {
     "title": "60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名",
     "source": "OSChina",
     "link": "https://www.oschina.net/news/503945",
     "abstract": "11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开展创新应用设计与原型开发，推动前沿技术的实践探索与创新成果转化。 据悉，本届大赛设立总额60万元的现金奖池。除现金奖励外，赛事还提......",
     "pscore": 85,
     "category": "CHIP_FRONT",
-    "rank": "02",
+    "rank": "04",
     "trend": "up"
   },
   {
@@ -26,8 +46,8 @@
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "03",
-    "trend": "up"
+    "rank": "05",
+    "trend": "down"
   },
   {
     "title": "Google Cloud TPUs made available to Hugging Face users",
@@ -36,7 +56,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
+    "rank": "06",
     "trend": "down"
   },
   {
@@ -46,8 +66,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
-    "trend": "up"
+    "rank": "07",
+    "trend": "down"
   },
   {
     "title": "Groq on Hugging Face Inference Providers 🔥",
@@ -56,8 +76,18 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "06",
+    "rank": "08",
     "trend": "down"
+  },
+  {
+    "title": "Verre 0.5.1 发布：14MB 原生 Rust 的 AI 编程 CLI 统一客户端",
+    "source": "OSChina",
+    "link": "https://www.oschina.net/news/503963",
+    "abstract": "Verre 0.5.1 现已正式发布。Verre（法语“玻璃”）是一个基于 Rust 与系统原生 WebView（Tauri 2）构建的轻量级开源客户端（主程序约 14 MB，无 Electron 与 Node 运行时），可将本机已安装登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek H...",
+    "pscore": 77,
+    "category": "CHIP_FRONT",
+    "rank": "09",
+    "trend": "up"
   },
   {
     "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
@@ -66,8 +96,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "07",
-    "trend": "up"
+    "rank": "10",
+    "trend": "down"
   },
   {
     "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
@@ -76,7 +106,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "11",
     "trend": "up"
   },
   {
@@ -86,7 +116,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "09",
+    "rank": "12",
     "trend": "up"
   },
   {
@@ -96,7 +126,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
+    "rank": "13",
     "trend": "up"
   },
   {
@@ -106,17 +136,17 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
+    "rank": "14",
     "trend": "up"
   },
   {
-    "title": "AMD Server Performance Up 200x Geo Mean & 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks",
-    "source": "Phoronix",
-    "link": "https://www.phoronix.com/review/amd-opteron-epyc-zen6",
-    "abstract": "Last week I published benchmarks looking at how the new 6th Gen AMD EPYC \"Venice\" performance compares to the original 1st Gen EPYC \"Naples\". That was around 12x faster on a geo me...",
-    "pscore": 66,
+    "title": "专访华为Fellow李世军：共建开源鸿蒙跨平台中间件生态，夯实万物智联数字底座",
+    "source": "OSChina",
+    "link": "https://www.oschina.net/news/503974",
+    "abstract": "2026 年 11 月，华为宣布搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备正式达成 1 亿台里程碑，搭载开源鸿蒙生态的各类型设备已突破 14 亿台，覆盖金融、超高清、航天、教育、商显、工业、警务、城市、交通、医疗、电力、能源、政务等多个关键行业。 万物智联时代，终端硬件走向高度异构，消费设备、行业终端算力跨度巨大......",
+    "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "12",
+    "rank": "15",
     "trend": "down"
   }
 ]
