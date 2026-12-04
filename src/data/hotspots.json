@@ -1,22 +1,32 @@
 [
   {
+    "title": "英伟达把超算送上天，下一步是轨道数据中心",
+    "source": "OSChina",
+    "link": "https://www.oschina.net/news/504053",
+    "abstract": "NVIDIA 在 GTC DC 大会上发布了 Kyber Galaxy——一台专门为太空设计的 AI 超算。明年随 SpaceX 发射。 它是“地球版” Vera Rubin NVL72 机架的缩小版，跟 SpaceX 合作设计。体积大概是标准 Vera Rubin NVL72 的三分之一，装 72 颗 Rubin GPU 和 32 颗 Vera CPU，密...",
+    "pscore": 99,
+    "category": "CHIP_FRONT",
+    "rank": "01",
+    "trend": "up"
+  },
+  {
     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
     "source": "SemiWiki",
     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
     "abstract": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable ...",
     "pscore": 89,
     "category": "CHIP_FRONT",
-    "rank": "01",
-    "trend": "down"
+    "rank": "02",
+    "trend": "up"
   },
   {
-    "title": "60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名",
-    "source": "OSChina",
-    "link": "https://www.oschina.net/news/503945",
-    "abstract": "11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开展创新应用设计与原型开发，推动前沿技术的实践探索与创新成果转化。 据悉，本届大赛设立总额60万元的现金奖池。除现金奖励外，赛事还提......",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "source": "QbitAI",
+    "link": "https://www.qbitai.com/2026/12/514888.html",
+    "abstract": "让认知与“感知行动”高效协作...",
     "pscore": 85,
     "category": "CHIP_FRONT",
-    "rank": "02",
+    "rank": "03",
     "trend": "up"
   },
   {
@@ -26,8 +36,8 @@
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "03",
-    "trend": "down"
+    "rank": "04",
+    "trend": "up"
   },
   {
     "title": "Google Cloud TPUs made available to Hugging Face users",
@@ -36,7 +46,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
+    "rank": "05",
     "trend": "down"
   },
   {
@@ -46,8 +56,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
-    "trend": "up"
+    "rank": "06",
+    "trend": "down"
   },
   {
     "title": "Groq on Hugging Face Inference Providers 🔥",
@@ -56,7 +66,7 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "06",
+    "rank": "07",
     "trend": "down"
   },
   {
@@ -66,8 +76,8 @@
     "abstract": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust 与系统原生 WebView（Tauri 2）构建，主程序约 14 MB，无需 Electron 或 Node 运行时。它能在同一个窗口中使用本机已安装并登录的 Claude Code、Codex、Cursor、Antigravity、Gem...",
     "pscore": 77,
     "category": "CHIP_FRONT",
-    "rank": "07",
-    "trend": "down"
+    "rank": "08",
+    "trend": "up"
   },
   {
     "title": "Verre 0.5.1 发布：14MB 原生 Rust 的 AI 编程 CLI 统一客户端",
@@ -76,7 +86,7 @@
     "abstract": "Verre 0.5.1 现已正式发布。Verre（法语“玻璃”）是一个基于 Rust 与系统原生 WebView（Tauri 2）构建的轻量级开源客户端（主程序约 14 MB，无 Electron 与 Node 运行时），可将本机已安装登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek H...",
     "pscore": 77,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "09",
     "trend": "down"
   },
   {
@@ -86,7 +96,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "09",
+    "rank": "10",
     "trend": "down"
   },
   {
@@ -96,7 +106,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
+    "rank": "11",
     "trend": "down"
   },
   {
@@ -106,8 +116,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
-    "trend": "up"
+    "rank": "12",
+    "trend": "down"
   },
   {
     "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
@@ -116,8 +126,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "12",
-    "trend": "up"
+    "rank": "13",
+    "trend": "down"
   },
   {
     "title": "Hugging Face on PyTorch / XLA TPUs",
@@ -126,7 +136,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "13",
+    "rank": "14",
     "trend": "down"
   },
   {
@@ -136,7 +146,7 @@
     "abstract": "2026 年 11 月，华为宣布搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备正式达成 1 亿台里程碑，搭载开源鸿蒙生态的各类型设备已突破 14 亿台，覆盖金融、超高清、航天、教育、商显、工业、警务、城市、交通、医疗、电力、能源、政务等多个关键行业。 万物智联时代，终端硬件走向高度异构，消费设备、行业终端算力跨度巨大......",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "14",
+    "rank": "15",
     "trend": "up"
   }
 ]
