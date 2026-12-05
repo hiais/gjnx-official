@@ -20,23 +20,13 @@
     "trend": "down"
   },
   {
-    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-    "source": "QbitAI",
-    "link": "https://www.qbitai.com/2026/12/514888.html",
-    "abstract": "让认知与“感知行动”高效协作...",
-    "pscore": 85,
-    "category": "CHIP_FRONT",
-    "rank": "03",
-    "trend": "down"
-  },
-  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "source": "ArsTechnica",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
+    "rank": "03",
     "trend": "up"
   },
   {
@@ -46,8 +36,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
-    "trend": "up"
+    "rank": "04",
+    "trend": "down"
   },
   {
     "title": "Training a language model with 🤗 Transformers using TensorFlow and TPUs",
@@ -56,7 +46,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "06",
+    "rank": "05",
     "trend": "up"
   },
   {
@@ -66,7 +56,7 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "07",
+    "rank": "06",
     "trend": "up"
   },
   {
@@ -76,7 +66,7 @@
     "abstract": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust 与系统原生 WebView（Tauri 2）构建，主程序约 14 MB，无需 Electron 或 Node 运行时。它能在同一个窗口中使用本机已安装并登录的 Claude Code、Codex、Cursor、Antigravity、Gem...",
     "pscore": 77,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "07",
     "trend": "up"
   },
   {
@@ -86,8 +76,8 @@
     "abstract": "Verre 0.5.1 现已正式发布。Verre（法语“玻璃”）是一个基于 Rust 与系统原生 WebView（Tauri 2）构建的轻量级开源客户端（主程序约 14 MB，无 Electron 与 Node 运行时），可将本机已安装登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek H...",
     "pscore": 77,
     "category": "CHIP_FRONT",
-    "rank": "09",
-    "trend": "down"
+    "rank": "08",
+    "trend": "up"
   },
   {
     "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
@@ -96,8 +86,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
-    "trend": "up"
+    "rank": "09",
+    "trend": "down"
   },
   {
     "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
@@ -106,7 +96,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
+    "rank": "10",
     "trend": "up"
   },
   {
@@ -116,7 +106,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "12",
+    "rank": "11",
     "trend": "down"
   },
   {
@@ -126,7 +116,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "13",
+    "rank": "12",
     "trend": "down"
   },
   {
@@ -134,6 +124,16 @@
     "source": "HuggingFace",
     "link": "https://huggingface.co/blog/pytorch-xla",
     "abstract": "",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "13",
+    "trend": "down"
+  },
+  {
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "source": "QbitAI",
+    "link": "https://www.qbitai.com/2026/12/515539.html",
+    "abstract": "Anthropic公开历代Claude训练底牌...",
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "14",
@@ -147,6 +147,6 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "15",
-    "trend": "up"
+    "trend": "down"
   }
 ]
