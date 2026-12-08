@@ -7,6 +7,16 @@
     "pscore": 99,
     "category": "CHIP_FRONT",
     "rank": "01",
+    "trend": "down"
+  },
+  {
+    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+    "source": "QbitAI",
+    "link": "https://www.qbitai.com/2026/12/515936.html",
+    "abstract": "光合智能物理 AI 引擎，重构算力基础设施“确定性”...",
+    "pscore": 92,
+    "category": "CHIP_FRONT",
+    "rank": "02",
     "trend": "up"
   },
   {
@@ -16,7 +26,7 @@
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "02",
+    "rank": "03",
     "trend": "down"
   },
   {
@@ -26,7 +36,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "03",
+    "rank": "04",
     "trend": "up"
   },
   {
@@ -36,17 +46,17 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
-    "trend": "up"
+    "rank": "05",
+    "trend": "down"
   },
   {
-    "title": "评测，正在成为端侧AI的“最后一公里”",
-    "source": "QbitAI",
-    "link": "https://www.qbitai.com/2026/12/515814.html",
-    "abstract": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能...",
+    "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+    "source": "Phoronix",
+    "link": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
+    "abstract": "FastFlowLM \"FLM\" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
+    "rank": "06",
     "trend": "down"
   },
   {
@@ -55,16 +65,6 @@
     "link": "https://huggingface.co/blog/inference-providers-groq",
     "abstract": "",
     "pscore": 80,
-    "category": "CHIP_FRONT",
-    "rank": "06",
-    "trend": "up"
-  },
-  {
-    "title": "Verre 0.5.3 发布，新增额度总览与会话选项记忆",
-    "source": "OSChina",
-    "link": "https://www.oschina.net/news/504004",
-    "abstract": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust 与系统原生 WebView（Tauri 2）构建，主程序约 14 MB，无需 Electron 或 Node 运行时。它能在同一个窗口中使用本机已安装并登录的 Claude Code、Codex、Cursor、Antigravity、Gem...",
-    "pscore": 77,
     "category": "CHIP_FRONT",
     "rank": "07",
     "trend": "up"
@@ -87,7 +87,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "09",
-    "trend": "down"
+    "trend": "up"
   },
   {
     "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
@@ -97,7 +97,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "10",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
@@ -107,7 +107,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "11",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "Hugging Face on PyTorch / XLA TPUs",
@@ -117,16 +117,6 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "12",
-    "trend": "down"
-  },
-  {
-    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-    "source": "QbitAI",
-    "link": "https://www.qbitai.com/2026/12/515803.html",
-    "abstract": "算力基础设施发展迎来基于RSI的第三次跃迁...",
-    "pscore": 75,
-    "category": "CHIP_FRONT",
-    "rank": "13",
     "trend": "down"
   }
 ]
