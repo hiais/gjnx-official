@@ -1,22 +1,12 @@
 [
   {
-    "title": "英伟达把超算送上天，下一步是轨道数据中心",
-    "source": "OSChina",
-    "link": "https://www.oschina.net/news/504053",
-    "abstract": "NVIDIA 在 GTC DC 大会上发布了 Kyber Galaxy——一台专门为太空设计的 AI 超算。明年随 SpaceX 发射。 它是“地球版” Vera Rubin NVL72 机架的缩小版，跟 SpaceX 合作设计。体积大概是标准 Vera Rubin NVL72 的三分之一，装 72 颗 Rubin GPU 和 32 颗 Vera CPU，密...",
-    "pscore": 99,
-    "category": "CHIP_FRONT",
-    "rank": "01",
-    "trend": "up"
-  },
-  {
     "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
     "source": "QbitAI",
     "link": "https://www.qbitai.com/2026/12/515936.html",
     "abstract": "光合智能物理 AI 引擎，重构算力基础设施“确定性”...",
     "pscore": 92,
     "category": "CHIP_FRONT",
-    "rank": "02",
+    "rank": "01",
     "trend": "down"
   },
   {
@@ -26,8 +16,8 @@
     "abstract": "Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes......",
     "pscore": 85,
     "category": "CHIP_FRONT",
-    "rank": "03",
-    "trend": "down"
+    "rank": "02",
+    "trend": "up"
   },
   {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
@@ -36,8 +26,8 @@
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
-    "trend": "up"
+    "rank": "03",
+    "trend": "down"
   },
   {
     "title": "Google Cloud TPUs made available to Hugging Face users",
@@ -46,7 +36,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
+    "rank": "04",
     "trend": "up"
   },
   {
@@ -56,8 +46,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "06",
-    "trend": "down"
+    "rank": "05",
+    "trend": "up"
   },
   {
     "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
@@ -66,8 +56,8 @@
     "abstract": "In addition to this week's updated FastFlowLM with now a fully open-source NPU back-end, some additional AMD Ryzen AI NPU news  this week is the release today of MLIR-AIE 1.5......",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "07",
-    "trend": "up"
+    "rank": "06",
+    "trend": "down"
   },
   {
     "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
@@ -76,7 +66,7 @@
     "abstract": "FastFlowLM \"FLM\" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "07",
     "trend": "up"
   },
   {
@@ -86,7 +76,7 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "09",
+    "rank": "08",
     "trend": "up"
   },
   {
@@ -96,8 +86,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
-    "trend": "up"
+    "rank": "09",
+    "trend": "down"
   },
   {
     "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
@@ -106,8 +96,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
-    "trend": "up"
+    "rank": "10",
+    "trend": "down"
   },
   {
     "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
@@ -116,7 +106,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "12",
+    "rank": "11",
     "trend": "down"
   },
   {
@@ -126,8 +116,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "13",
-    "trend": "down"
+    "rank": "12",
+    "trend": "up"
   },
   {
     "title": "Hugging Face on PyTorch / XLA TPUs",
@@ -136,7 +126,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "14",
+    "rank": "13",
     "trend": "up"
   }
 ]
