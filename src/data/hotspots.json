@@ -1,42 +1,12 @@
 [
   {
-    "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
-    "source": "Phoronix",
-    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
-    "abstract": "AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year f...",
-    "pscore": 92,
-    "category": "CHIP_FRONT",
-    "rank": "01",
-    "trend": "down"
-  },
-  {
-    "title": "xf86-input X.Org Drivers See First New Releases In Years",
-    "source": "Phoronix",
-    "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
-    "abstract": "For dedicated X.Org Server fans, Oracle Solaris engineer and longtime X.Org developer Alan Coopersmith has some early holiday presents. Several of the main xf86-input drivers saw n...",
-    "pscore": 89,
-    "category": "CHIP_FRONT",
-    "rank": "02",
-    "trend": "up"
-  },
-  {
-    "title": "What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries",
-    "source": "SemiWiki",
-    "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/",
-    "abstract": "The U.S. Bureau of Industry and Security (BIS) is adding worldwide licensing requirements for certain software and technology used to develop or manufacture chips with backside pow...",
-    "pscore": 87,
-    "category": "CHIP_FRONT",
-    "rank": "03",
-    "trend": "down"
-  },
-  {
     "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
     "source": "Phoronix",
     "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
     "abstract": "Etnaviv has been around for years as the Mesa Gallium3D driver for Vivante graphics IP for OpenGL support. With time it's also seen Vivante NPU support while now Etnavk is being de...",
     "pscore": 85,
     "category": "CHIP_FRONT",
-    "rank": "04",
+    "rank": "01",
     "trend": "up"
   },
   {
@@ -46,8 +16,8 @@
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
-    "trend": "down"
+    "rank": "02",
+    "trend": "up"
   },
   {
     "title": "Training the next Olmo with Google Cloud TPUs",
@@ -56,7 +26,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "06",
+    "rank": "03",
     "trend": "up"
   },
   {
@@ -66,7 +36,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "07",
+    "rank": "04",
     "trend": "down"
   },
   {
@@ -76,8 +46,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "08",
-    "trend": "down"
+    "rank": "05",
+    "trend": "up"
   },
   {
     "title": "🔥Jync v2.7.4 · 全量与 CDC 提速、金仓逻辑解码与可靠性加固",
@@ -86,8 +56,8 @@
     "abstract": "本版概要 本版重点提升全量与 CDC 吞吐，新增金仓逻辑解码、PostgreSQL 流式复制和切换前序列对齐，并修复数据正确性与安全问题。 新增 全量提速：非空目标暂存合并支持主流数据库，MySQL 空目标支持 LOAD DATA，PG/SQL Server 支持大字段流式加载。 逻辑 CDC：金仓新增 syslogical_output 二进制插件，Pos...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "09",
-    "trend": "down"
+    "rank": "06",
+    "trend": "up"
   },
   {
     "title": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
@@ -96,7 +66,7 @@
     "abstract": "2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的「放量 · 2026 极新 AIGC 创新大会」在杭州良渚芯云影视基地举行。 大会期间，「2026 AI 引擎独角兽 TOP50」「2026 AIGC 行业创新榜 TOP100」「2026 AI 出海 TOP50...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "10",
+    "rank": "07",
     "trend": "down"
   },
   {
@@ -106,17 +76,7 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "11",
-    "trend": "down"
-  },
-  {
-    "title": "Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A协议补齐，工具运行时加固",
-    "source": "OSChina",
-    "link": "https://www.oschina.net/news/504199",
-    "abstract": "covonaut 是一个面向生产环境的 Go Agent 框架，MIT 许可，要求 Go 1.25 以上。框架包含 Agent 运行时（agentcore）、内置工具集、多个模型 Provider（OpenAI 兼容、Anthropic、Gemini、Bedrock、Vertex、Mistral、Copilot）、终端界面，以及 ACP、AG-UI、A2UI...",
-    "pscore": 77,
-    "category": "CHIP_FRONT",
-    "rank": "12",
+    "rank": "08",
     "trend": "down"
   },
   {
@@ -126,7 +86,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "13",
+    "rank": "09",
     "trend": "up"
   },
   {
@@ -136,8 +96,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "14",
-    "trend": "down"
+    "rank": "10",
+    "trend": "up"
   },
   {
     "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
@@ -146,7 +106,47 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "15",
+    "rank": "11",
     "trend": "up"
+  },
+  {
+    "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
+    "source": "HuggingFace",
+    "link": "https://huggingface.co/blog/sdxl_jax",
+    "abstract": "",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "12",
+    "trend": "up"
+  },
+  {
+    "title": "Hugging Face on PyTorch / XLA TPUs",
+    "source": "HuggingFace",
+    "link": "https://huggingface.co/blog/pytorch-xla",
+    "abstract": "",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "13",
+    "trend": "down"
+  },
+  {
+    "title": "What do the ‘typical’ or ‘maximum’ network switch power consumption figures actually mean in reality?",
+    "source": "SemiWiki",
+    "link": "https://semiwiki.com/semiconductor-manufacturers/377291-what-do-the-typical-or-maximum-network-switch-power-consumption-figures-actually-mean-in-reality/",
+    "abstract": "In a data center, network hardware accounts for around 10% of total power consumption. When hyperscalers source data center switches, one of the key things they look at is the powe...",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "14",
+    "trend": "down"
+  },
+  {
+    "title": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
+    "source": "Phoronix",
+    "link": "https://www.phoronix.com/news/libinput-1.33",
+    "abstract": "Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there ...",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "15",
+    "trend": "down"
   }
 ]
