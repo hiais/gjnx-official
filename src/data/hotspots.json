@@ -7,7 +7,7 @@
     "pscore": 92,
     "category": "CHIP_FRONT",
     "rank": "01",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "xf86-input X.Org Drivers See First New Releases In Years",
@@ -27,7 +27,7 @@
     "pscore": 87,
     "category": "CHIP_FRONT",
     "rank": "03",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
@@ -40,24 +40,14 @@
     "trend": "up"
   },
   {
-    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-    "source": "QbitAI",
-    "link": "https://www.qbitai.com/2026/12/517135.html",
-    "abstract": "Infra要从GPU Maxxing转向Token Maxxing...",
-    "pscore": 85,
-    "category": "CHIP_FRONT",
-    "rank": "05",
-    "trend": "up"
-  },
-  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "source": "ArsTechnica",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "06",
-    "trend": "up"
+    "rank": "05",
+    "trend": "down"
   },
   {
     "title": "Training the next Olmo with Google Cloud TPUs",
@@ -66,7 +56,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "07",
+    "rank": "06",
     "trend": "up"
   },
   {
@@ -76,7 +66,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "07",
     "trend": "down"
   },
   {
@@ -84,6 +74,16 @@
     "source": "HuggingFace",
     "link": "https://huggingface.co/blog/tf_tpu",
     "abstract": "",
+    "pscore": 82,
+    "category": "CHIP_FRONT",
+    "rank": "08",
+    "trend": "down"
+  },
+  {
+    "title": "🔥Jync v2.7.4 · 全量与 CDC 提速、金仓逻辑解码与可靠性加固",
+    "source": "OSChina",
+    "link": "https://www.oschina.net/news/504314",
+    "abstract": "本版概要 本版重点提升全量与 CDC 吞吐，新增金仓逻辑解码、PostgreSQL 流式复制和切换前序列对齐，并修复数据正确性与安全问题。 新增 全量提速：非空目标暂存合并支持主流数据库，MySQL 空目标支持 LOAD DATA，PG/SQL Server 支持大字段流式加载。 逻辑 CDC：金仓新增 syslogical_output 二进制插件，Pos...",
     "pscore": 82,
     "category": "CHIP_FRONT",
     "rank": "09",
@@ -97,7 +97,7 @@
     "pscore": 82,
     "category": "CHIP_FRONT",
     "rank": "10",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "Groq on Hugging Face Inference Providers 🔥",
@@ -107,7 +107,7 @@
     "pscore": 80,
     "category": "CHIP_FRONT",
     "rank": "11",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A协议补齐，工具运行时加固",
@@ -137,7 +137,7 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "14",
-    "trend": "up"
+    "trend": "down"
   },
   {
     "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
@@ -147,6 +147,6 @@
     "pscore": 75,
     "category": "CHIP_FRONT",
     "rank": "15",
-    "trend": "down"
+    "trend": "up"
   }
 ]
