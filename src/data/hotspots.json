@@ -1,22 +1,12 @@
 [
   {
-    "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
-    "source": "Phoronix",
-    "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
-    "abstract": "Etnaviv has been around for years as the Mesa Gallium3D driver for Vivante graphics IP for OpenGL support. With time it's also seen Vivante NPU support while now Etnavk is being de...",
-    "pscore": 85,
-    "category": "CHIP_FRONT",
-    "rank": "01",
-    "trend": "down"
-  },
-  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "source": "ArsTechnica",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "02",
+    "rank": "01",
     "trend": "up"
   },
   {
@@ -26,7 +16,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "03",
+    "rank": "02",
     "trend": "up"
   },
   {
@@ -36,8 +26,8 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
-    "trend": "up"
+    "rank": "03",
+    "trend": "down"
   },
   {
     "title": "Training a language model with 🤗 Transformers using TensorFlow and TPUs",
@@ -46,7 +36,7 @@
     "abstract": "",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "05",
+    "rank": "04",
     "trend": "up"
   },
   {
@@ -56,18 +46,8 @@
     "abstract": "本版概要 本版重点提升全量与 CDC 吞吐，新增金仓逻辑解码、PostgreSQL 流式复制和切换前序列对齐，并修复数据正确性与安全问题。 新增 全量提速：非空目标暂存合并支持主流数据库，MySQL 空目标支持 LOAD DATA，PG/SQL Server 支持大字段流式加载。 逻辑 CDC：金仓新增 syslogical_output 二进制插件，Pos...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "06",
+    "rank": "05",
     "trend": "up"
-  },
-  {
-    "title": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
-    "source": "OSChina",
-    "link": "https://www.oschina.net/news/504219",
-    "abstract": "2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的「放量 · 2026 极新 AIGC 创新大会」在杭州良渚芯云影视基地举行。 大会期间，「2026 AI 引擎独角兽 TOP50」「2026 AIGC 行业创新榜 TOP100」「2026 AI 出海 TOP50...",
-    "pscore": 82,
-    "category": "CHIP_FRONT",
-    "rank": "07",
-    "trend": "down"
   },
   {
     "title": "Groq on Hugging Face Inference Providers 🔥",
@@ -76,17 +56,7 @@
     "abstract": "",
     "pscore": 80,
     "category": "CHIP_FRONT",
-    "rank": "08",
-    "trend": "down"
-  },
-  {
-    "title": "I don't want your goddamn Claude output",
-    "source": "HackerNews",
-    "link": "https://news.ycombinator.com/item?id=50927814",
-    "abstract": "Comments...",
-    "pscore": 75,
-    "category": "CHIP_FRONT",
-    "rank": "09",
+    "rank": "06",
     "trend": "up"
   },
   {
@@ -96,7 +66,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
+    "rank": "07",
     "trend": "down"
   },
   {
@@ -106,7 +76,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
+    "rank": "08",
     "trend": "up"
   },
   {
@@ -116,8 +86,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "12",
-    "trend": "down"
+    "rank": "09",
+    "trend": "up"
   },
   {
     "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
@@ -126,8 +96,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "13",
-    "trend": "down"
+    "rank": "10",
+    "trend": "up"
   },
   {
     "title": "Hugging Face on PyTorch / XLA TPUs",
@@ -136,8 +106,8 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "14",
-    "trend": "up"
+    "rank": "11",
+    "trend": "down"
   },
   {
     "title": "What do the ‘typical’ or ‘maximum’ network switch power consumption figures actually mean in reality?",
@@ -146,7 +116,37 @@
     "abstract": "In a data center, network hardware accounts for around 10% of total power consumption. When hyperscalers source data center switches, one of the key things they look at is the powe...",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "15",
+    "rank": "12",
+    "trend": "up"
+  },
+  {
+    "title": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
+    "source": "Phoronix",
+    "link": "https://www.phoronix.com/news/libinput-1.33",
+    "abstract": "Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there ...",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "13",
     "trend": "down"
+  },
+  {
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "source": "QbitAI",
+    "link": "https://www.qbitai.com/2026/12/517503.html",
+    "abstract": "重塑算力分配...",
+    "pscore": 75,
+    "category": "CHIP_FRONT",
+    "rank": "14",
+    "trend": "up"
+  },
+  {
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "HackerNews",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "abstract": "Comments...",
+    "pscore": 70,
+    "category": "CHIP_FRONT",
+    "rank": "15",
+    "trend": "up"
   }
 ]
