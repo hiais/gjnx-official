@@ -30,34 +30,24 @@
     "trend": "down"
   },
   {
+    "title": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026",
+    "source": "SemiWiki",
+    "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/",
+    "abstract": "For decades, semiconductor innovation followed a relatively predictable trajectory: shrink transistors, increase transistor density, and improve performance while reducing power co...",
+    "pscore": 89,
+    "category": "CHIP_FRONT",
+    "rank": "04",
+    "trend": "up"
+  },
+  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "source": "ArsTechnica",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "abstract": "The Cairn AI framework is proving to be a boon for defenders and attackers....",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "04",
-    "trend": "down"
-  },
-  {
-    "title": "Google Cloud TPUs made available to Hugging Face users",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/tpu-inference-endpoints-spaces",
-    "abstract": "",
-    "pscore": 82,
-    "category": "CHIP_FRONT",
     "rank": "05",
-    "trend": "down"
-  },
-  {
-    "title": "Training a language model with 🤗 Transformers using TensorFlow and TPUs",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/tf_tpu",
-    "abstract": "",
-    "pscore": 82,
-    "category": "CHIP_FRONT",
-    "rank": "06",
-    "trend": "down"
+    "trend": "up"
   },
   {
     "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
@@ -66,7 +56,7 @@
     "abstract": "威云创达以空间智能与异构算力底座支撑物理AI落地...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "07",
+    "rank": "06",
     "trend": "up"
   },
   {
@@ -76,18 +66,8 @@
     "abstract": "本版概要 本版重点提升全量与 CDC 吞吐，新增金仓逻辑解码、PostgreSQL 流式复制和切换前序列对齐，并修复数据正确性与安全问题。 新增 全量提速：非空目标暂存合并支持主流数据库，MySQL 空目标支持 LOAD DATA，PG/SQL Server 支持大字段流式加载。 逻辑 CDC：金仓新增 syslogical_output 二进制插件，Pos...",
     "pscore": 82,
     "category": "CHIP_FRONT",
-    "rank": "08",
+    "rank": "07",
     "trend": "up"
-  },
-  {
-    "title": "Groq on Hugging Face Inference Providers 🔥",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/inference-providers-groq",
-    "abstract": "",
-    "pscore": 80,
-    "category": "CHIP_FRONT",
-    "rank": "09",
-    "trend": "down"
   },
   {
     "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
@@ -96,7 +76,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "10",
+    "rank": "08",
     "trend": "up"
   },
   {
@@ -106,37 +86,7 @@
     "abstract": "",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "11",
-    "trend": "up"
-  },
-  {
-    "title": "How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/keras-chatbot-arena",
-    "abstract": "",
-    "pscore": 75,
-    "category": "CHIP_FRONT",
-    "rank": "12",
-    "trend": "down"
-  },
-  {
-    "title": "🧨 Accelerating Stable Diffusion XL Inference with JAX on Cloud TPU v5e",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/sdxl_jax",
-    "abstract": "",
-    "pscore": 75,
-    "category": "CHIP_FRONT",
-    "rank": "13",
-    "trend": "up"
-  },
-  {
-    "title": "Hugging Face on PyTorch / XLA TPUs",
-    "source": "HuggingFace",
-    "link": "https://huggingface.co/blog/pytorch-xla",
-    "abstract": "",
-    "pscore": 75,
-    "category": "CHIP_FRONT",
-    "rank": "14",
+    "rank": "09",
     "trend": "down"
   },
   {
@@ -146,7 +96,27 @@
     "abstract": "国产算力生态迎来新变量...",
     "pscore": 75,
     "category": "CHIP_FRONT",
-    "rank": "15",
+    "rank": "10",
+    "trend": "up"
+  },
+  {
+    "title": "Gemini Helium",
+    "source": "HackerNews",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "abstract": "Comments...",
+    "pscore": 70,
+    "category": "CHIP_FRONT",
+    "rank": "11",
+    "trend": "down"
+  },
+  {
+    "title": "Gemini Helium",
+    "source": "HackerNews",
+    "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "abstract": "Comments...",
+    "pscore": 70,
+    "category": "CHIP_FRONT",
+    "rank": "12",
     "trend": "down"
   }
 ]
